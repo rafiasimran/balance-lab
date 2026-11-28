@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Balance Lab — 28-Day Digital Balance Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css?v=8">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg viewBox="0 0 32 32" aria-hidden="true" width="26" height="26"><path d="M16 4c-5 6-5 14 0 24 5-10 5-18 0-24z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 10v18" stroke="currentColor" stroke-width="1.2"/></svg>
+    <div><span class="brand-name">Balance Lab</span><span class="brand-sub">28-Day Research Tracker</span></div><span class="rtag">Research pilot</span>
+  </div>
+  <nav id="nav" hidden>
+    <button data-go="today" class="on">Today</button>
+    <button data-go="journey">My 28 days</button>
+    <button data-go="reviews">Reviews</button>
+    <button data-go="summary">Summary</button>
+    <button data-go="account" aria-label="Account">Account</button>
+  </nav>
+</header>
+<main id="app" aria-live="polite"></main>
+<div id="toast" role="status" hidden></div>
+<footer class="foot">This tracker is used for research purposes as part of a private, invitation-only pilot. It is a self-reported practice log — not a diagnosis, monitoring tool, or emergency service. <span class="ur" lang="ur" dir="rtl">یہ ٹریکر تحقیقی مقاصد کے لیے استعمال ہوتا ہے — صرف دعوت‌نامے پر۔</span></footer>
+<script src="./content.js?v=8"></script>
+<script src="./app.js?v=8"></script>
+</body>
+</html>

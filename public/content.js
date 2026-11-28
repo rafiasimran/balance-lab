@@ -1,0 +1,47 @@
+const STAGES=[
+ {k:"M",en:"Manage — notice before changing",ur:"ہفتہ 1: تبدیلی سے پہلے پیمائش",note:"No new rules this week. Just honest noticing — starting with Ammi."},
+ {k:"B",en:"Balance & Boundaries — one small agreement",ur:"ہفتہ 2: پوچھیں کیا چھن گیا؟",note:"Choose only ONE starter boundary."},
+ {k:"S",en:"Solution — replace, don't just remove",ur:"ہفتہ 3: صرف ہٹائیں نہیں، بدل دیں",note:"Pull one Boredom Jar card during peak screen hours."},
+ {k:"✓",en:"Sustain — adapt and continue",ur:"ہفتہ 4: جاری رکھیں",note:"Keep what fits. Hold a 10-minute Family Friday Review."}];
+const PRACTICES=[
+["Choose one moment","Identify the family moment you most want to feel calmer. Do not introduce any new restriction today."],
+["Notice your own use","If you like, read your own phone's daily screen-time total tonight. No screenshots needed."],
+["Notice phone pick-ups","Notice when you tend to reach for your phone. “I don't know” is a fine answer."],
+["Notice interruptions","Observe whether your phone interrupted one conversation today."],
+["Notice what was displaced","Did scrolling replace rest, conversation, movement, worship, or nothing you noticed?"],
+["Notice morning & evening","Reflect on the first and last moments you touched your phone."],
+["Weekly review","Read your week aloud and choose one realistic priority for next week."],
+["Choose one boundary","Pick one: charging outside bedrooms, screen-free dining table, devices in shared rooms, or a monthly app co-check."],
+["Make it realistic","Note honest exceptions — work, caregiving, emergencies."],
+["Invite family input","Discuss the boundary calmly. Ask what would make it fair for everyone."],
+["Prepare the environment","Choose a device-resting place, like a basket by the door."],
+["Protect one valued routine","Protect connection, rest, movement, or Salah/Qur'an time from notifications."],
+["Practice a calm transition","Try the Smooth Screen Transition script: a 3-minute warning, then a shared activity."],
+["Weekly review","Keep, simplify, or change your boundary."],
+["Choose a replacement","Pick one Boredom Jar activity for your hardest hour."],
+["Brief shared attention","Have one 15-minute screen-free conversation or shared activity."],
+["Hands-on activity","Try an age-appropriate hands-on card — kneading dough, a foil boat, shadow puppets."],
+["Choose a calming routine","Choose a calming practice — dhikr, a short walk, or quiet listening."],
+["Welcome an unplanned moment","When someone says “I'm bored,” offer the jar instead of a screen."],
+["Practice repair","If anyone slipped, try the Repair script: “I broke our rule. I'm sorry. Starting fresh.”"],
+["Weekly review","Which activities and scripts actually fit your home?"],
+["Review the original priority","Does your Day 1 moment still describe your main challenge?"],
+["Simplify","Remove one expectation that has felt unrealistic."],
+["Plan for exceptions","Agree how to handle visitors, travel, illness, and busy days."],
+["Agree on safe communication","Revisit the Zero-Shout Safe Harbor: if something online upsets us, we tell — and nobody is shouted at."],
+["Choose what to continue","Choose one boundary and one replacement practice to keep."],
+["Draft next-two-weeks plan","Write what support you would like next."],
+["Final reflection","Complete your final reflection. Thank you for showing up for your home."]];
+const SCRIPTS=[
+["Technoference (90 seconds)","“Habibi, I need 90 seconds to finish this message, then I'm putting my phone in the basket to listen with my whole heart.”"],
+["Smooth transition","“You have 3 minutes left on your timer. When it chimes, let's put the tablet to sleep and go make fruit chaat together.”"],
+["Welcoming boredom","“Alhamdulillah! Boredom is your brain's workshop opening up. Pick one card from our Boredom Jar.”"],
+["AI companion boundary","“ChatGPT is a clever pattern-matching tool — helpful for ideas, but it has no heart. When your heart feels heavy, come to Ammi first.”"],
+["Lowering the gaze online","“Swiping past something inappropriate when nobody is watching is an act of worship.”"],
+["“Everyone else has it”","“Every family builds the walls that protect their own home. In our family, we protect sleep and closeness first.”"],
+["Repair after a slip","“I broke our phone rule tonight. I'm sorry — I'm putting it away now and resetting tomorrow.”"],
+["Teen safe harbor","“You are never in too much trouble to tell me the truth. I'm listening to help, not to explode.”"]];
+const ACTIVITIES={
+"Ages 3–7":["Living-room tent fort","Prophet Nuh's foil boat test","Kneading roti dough","60-second silent listening game","Lamp shadow puppets","2-minute colour hunt","Sock basketball","Hand-tracing henna art","Balcony water painting","Spice smelling game","Toy car soapy wash","Gratitude dua chain"],
+"Ages 8–14":["Paper airplane tournament","Blind contour drawing","Making chai or lemonade","Seerah trivia duel","Cardboard charging stand","Postcard to grandparents","20 Questions: Muslim scientists","Speed-tidy challenge","Arabic root-word detective","Carrom or chess best-of-3","“Day Without Wi-Fi” comic","Plank / jump-rope record"],
+"Whole family":["Sunset walk, phones at home","Ammi & Abu childhood stories","Blindfolded fruit taste test","Family Surah recitation circle","2 Truths & 1 Tall Tale","No-fire stuffed dates","Gratitude Jar reading","Islamic history charades","Rooftop moon-phase check","Bedtime High-Low-Dua","Photo album storytelling","Sadaqah sorting box"]};
